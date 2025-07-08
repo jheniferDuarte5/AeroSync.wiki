@@ -17,5 +17,5 @@ Código git Historias de usuario:
 |---------------|------------------|---------------|
 | Forma         | Cumple con el requisito | @jheniferDuarte5|
 | Completo      | Esta completo | @Linacaro1609|
-| Consistente   | Cumple con el requisito |Hecmaibel18|
+| Consistente   | Cumple con el requisito | @Hecmaibel18|
 | Independiente | Cada Historia es independiente | @RonaldCarrascal|
