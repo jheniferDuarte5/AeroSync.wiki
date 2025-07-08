@@ -15,7 +15,7 @@ Código git Historias de usuario:
 ### Revisión
 | Criterio      | Comentario       | Realizado por |
 |---------------|------------------|---------------|
-| Forma         | Cumple con el requisito | @RonaldCarrascal|
-| Completo      | Esta completo | @RonaldCarrascal|
-| Consistente   | Cumple con el requisito | @RonaldCarrascal|
+| Forma         | Cumple con el requisito | @jheniferDuarte5|
+| Completo      | Esta completo | @Linacaro1609|
+| Consistente   | Cumple con el requisito |Hecmaibel18|
 | Independiente | Cada Historia es independiente | @RonaldCarrascal|
